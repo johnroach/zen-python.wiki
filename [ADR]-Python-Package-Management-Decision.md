@@ -10,6 +10,6 @@ Possible solutions have been listed as following:
 2. poetry
 3. pipenv
 
-## Exploring solutions
-
+## Result
+Went over different solutions. Poetry and pipenv were the strongest contenders. We decided to go with `pipenv` as it had more followers and contributors.
 
